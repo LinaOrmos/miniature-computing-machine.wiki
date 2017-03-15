@@ -12,6 +12,25 @@ Materiales.</h1>
 <h3>1 condensador de 47 uF 16v en adelante </h3>
 <h3>5 condensador de .01 uF (104) Cerámicos o de poliester. </h3>
 <h3>2 condensador de .001 uF (102) Cerámicos o de poliester. </h3>
+------------------------
+<h1>OTRO AMPLIFICADOR</h1>
+<h3>TDA1514A</h3>
+<h3>Condensador 220pf</h3>
+<h3>Condensador 220 mf</h3>
+<h3>Condensador 22nf</h3>
+<h3>Condensador 1mf</h3>
+<h3>Condensador 220pf</h3>
+<h3>Condensador 33mf </h3>
+<h3>2 Condensador 470mf </h3>
+<h3>Condensador 47mf </h3>
+
+<h3>Resistencia 3.3 ohms</h3>
+<h3>Resistencia 150 ohms</h3>
+<h3>Resistencia 82 ohms</h3>
+<h3>1 Resistencia 470 ohms</h3>
+<h3>2 Resistencia 22kohms </h3>
+<h3>Resistencia 680 ohms </h3>
+
 
 
 
