@@ -1,5 +1,5 @@
-Amplificador de Audio 30W. 
-Materiales.
+<h1>Amplificador de Audio 30W. 
+Materiales.</h1>
 
 <h3>1 Circuito Integrado TA 8210 AH</h3>
 <h3>2 Resistencias de 1k</h3>
