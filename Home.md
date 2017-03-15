@@ -1,8 +1,8 @@
 Amplificador de Audio 30W. 
 Materiales.
 
-1 Circuito Integrado TA 8210 AH
-2 Resistencias de 1k
+1 Circuito Integrado TA 8210 AH;
+2 Resistencias de 1k;
 2 Resistencias de 4.5K
 1 resistencia de 3.9K
 1 Resistencia de 10K
